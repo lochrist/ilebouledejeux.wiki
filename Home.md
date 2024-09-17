@@ -1,6 +1,8 @@
 # Bienvenu sur l'île boule de jeux
 ![](images/ilebouledefeu.png)
 
+L'activité est ouverte aux enfants de la 3e année a la 6e année.
+
 Pour t'inscrire c'est **[ici](https://docs.google.com/forms/d/10cippBQK_mIiAbNT1N7McrBtjtptgvCRPJiFWkhutr4)**.
 
 Ou cliques ici: https://docs.google.com/forms/d/10cippBQK_mIiAbNT1N7McrBtjtptgvCRPJiFWkhutr4.
