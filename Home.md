@@ -13,8 +13,9 @@ Le coût pour la session est de 150$. On fera plusieurs activités:
 
 - Découvrir et apprendre divers jeux: Ticket to ride, King Domino, Karak, Star Realms et plusieurs autres.
 - Tu vas apprendre a peindre des figurines et tu verras que c'est assez simple et amusant. Et tu pourras **garder les figurines** que tu as peint après!
-![](images/paint.png)
-![](images/figurines.png)
 - On va construire un jeu!
 - Tu pourras aussi choisir un des jeux auxquels tu auras jouer et le rapporter chez toi. 
+![](images/paint.png)
+![](images/figurines.png)
+
 
